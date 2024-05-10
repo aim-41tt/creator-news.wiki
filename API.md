@@ -21,6 +21,7 @@ http://localhost:8041/news/api
         "title": "Заголовок новости",
         "topic": "Тема новости",
         "description": "Описание новости",
+        "url_imag": "ссылка на изображение",
         "contentNews": {
             "id": 1,
             "content": "Контент новости"
@@ -31,6 +32,7 @@ http://localhost:8041/news/api
         "title": "Заголовок новости",
         "topic": "Тема новости",
         "description": "Описание новости",
+        "url_imag": "ссылка на изображение",
         "contentNews": {
             "id": 2,
             "content": "Контент новости"
@@ -55,6 +57,7 @@ http://localhost:8041/news/api
   "title": "Новый заголовок новости",
   "topic": "Новая тема",
   "description": "Новое описание",
+  "url_imag": "ссылка на изображение",
   "contentNews": {
     "id": 1,
     "content": "Новый контент"
@@ -76,6 +79,7 @@ http://localhost:8041/news/api
   "title": "Новый заголовок новости",
   "topic": "Новая тема",
   "description": "Новое описание",
+  "url_imag": "ссылка на изображение",
   "contentNews": {
     "id": 1,
     "content": "Новый контент"
@@ -100,6 +104,7 @@ http://localhost:8041/news/api
     "title": "Новый заголовок новости",
     "topic": "Новая тема",
     "description": "Новое описание",
+    "url_imag": "ссылка на изображение",
     "contentNews": {
       "id": 1,
       "content": "Новый контент"
@@ -110,6 +115,7 @@ http://localhost:8041/news/api
     "title": "Новый заголовок новости",
     "topic": "Новая тема",
     "description": "Новое описание",
+    "url_imag": "ссылка на изображение",
     "contentNews": {
       "id": 2,
       "content": "Новый контент"
@@ -133,6 +139,7 @@ http://localhost:8041/news/api
   "title": "Новый заголовок новости",
   "topic": "Новая тема",
   "description": "Новое описание",
+  "url_imag": "ссылка на изображение",
   "contentNews": {
     "id": 3,
     "content": "Новый контент"
